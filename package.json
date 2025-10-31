@@ -1,0 +1,33 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "serverless.ts",
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "sls:dev": "sls deploy"
+  },
+  "description": "",
+  "dependencies": {
+    "@serverless/typescript": "^4.20.2",
+    "aws-sdk": "^2.1692.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7",
+    "sequelize-typescript": "^2.1.6",
+    "serverless-http": "^3.2.0",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.3",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.156",
+    "@types/express": "^5.0.4",
+    "@types/node": "^24.9.2",
+    "@types/pg": "^8.15.6",
+    "@types/sequelize": "^4.28.20",
+    "serverless-offline": "^14.4.0",
+    "tsc-alias": "^1.8.16"
+  }
+}
